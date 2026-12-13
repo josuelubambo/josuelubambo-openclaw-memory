@@ -1,0 +1,18 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# Runtime memory data & logs
+memory/
+*.log
+node_modules/
+
+# OS & editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
